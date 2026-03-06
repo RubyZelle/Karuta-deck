@@ -33,4 +33,4 @@ with open(os.path.join(path, 'README.md'), "w") as file:
             file.write(f"### {c['id']:02d} - {c['title']}\n")
         file.write(f"&emsp;**Anime :** [{c['anime']}](https://anilist.co/anime/{c['anilist_id']}) - {c['numbering']}  \n")
         file.write(f"&emsp;**Artiste(s) :** {c['authors']}  \n\n")
-        file.write(f'<img src="Visuals/{c['image'].replace(" ", "%20")}" alt="{" ".join([c['anime'], c['numbering'], c['title']])}" width="250"/>  \n\n')
+        file.write(f"<img src=\"Visuals/{c['image'].replace(' ', '%20')}\" alt=\"{' '.join([c['anime'], c['numbering'], c['title']])}\" width=\"250\"/>  \n\n")
